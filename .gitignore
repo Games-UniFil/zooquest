@@ -6,7 +6,6 @@
 build/
 exports/
 export.cfg
-export_presets.cfg
 
 # Python
 __pycache__/
